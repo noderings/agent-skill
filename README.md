@@ -1,5 +1,7 @@
 # NodeRings agent skill
 
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/noderings/agent-skill/blob/main/LICENSE)
+
 An agent skill that tells a coding agent how to use [NodeRings](https://noderings.com), a marketplace for VPS providers, through its hosted MCP server and public price list.
 
 ## Install
@@ -18,7 +20,12 @@ Or copy `SKILL.md` into your agent's skills folder.
 
 The skill is a single Markdown file. It contains no scripts and downloads nothing.
 
-Links: [noderings.com](https://noderings.com) · [docs](https://docs.noderings.com) · [MCP server](https://github.com/noderings/mcp)
+## Links
+
+- Website: [noderings.com](https://noderings.com)
+- Docs: [docs.noderings.com](https://docs.noderings.com)
+- MCP server: [github.com/noderings/mcp](https://github.com/noderings/mcp)
+- MCP page: [noderings.com/mcp](https://noderings.com/mcp)
 
 ## License
 
